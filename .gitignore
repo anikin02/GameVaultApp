@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+
+# Xcode user settings
+xcuserdata/
+*.xcuserstate
+
+# Build artifacts
+build/
+DerivedData/
+*.xcarchive
+
+# Swift / Objective-C
+*.hmap
+
+# App packaging
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+Packages/
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# API keys and secrets
+APIKeys.xcconfig
+Secrets.xcconfig
+.env
+
+# Code Injection
+iOSInjectionProject/
+
+# Temporary files
+*.log
+*.tmp
